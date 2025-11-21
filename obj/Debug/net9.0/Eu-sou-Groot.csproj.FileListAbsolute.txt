@@ -1,0 +1,14 @@
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\bin\Debug\net9.0\Eu-sou-Groot.exe
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\bin\Debug\net9.0\Eu-sou-Groot.deps.json
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\bin\Debug\net9.0\Eu-sou-Groot.runtimeconfig.json
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\bin\Debug\net9.0\Eu-sou-Groot.dll
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\bin\Debug\net9.0\Eu-sou-Groot.pdb
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\obj\Debug\net9.0\Eu-sou-Groot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\obj\Debug\net9.0\Eu-sou-Groot.AssemblyInfoInputs.cache
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\obj\Debug\net9.0\Eu-sou-Groot.AssemblyInfo.cs
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\obj\Debug\net9.0\Eu-sou-Groot.csproj.CoreCompileInputs.cache
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\obj\Debug\net9.0\Eu-sou-Groot.dll
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\obj\Debug\net9.0\refint\Eu-sou-Groot.dll
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\obj\Debug\net9.0\Eu-sou-Groot.pdb
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\obj\Debug\net9.0\Eu-sou-Groot.genruntimeconfig.cache
+C:\Users\AS\Desktop\codigosCS\Eu-sou-Groot\obj\Debug\net9.0\ref\Eu-sou-Groot.dll
